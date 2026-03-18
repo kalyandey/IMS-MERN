@@ -1,0 +1,13 @@
+node_modules
+pnpm-lock.yaml
+dist
+build
+.env*
+.DS_Store
+.vscode
+.idea
+*.log
+coverage
+apps/*/node_modules
+services/*/node_modules
+packages/*/node_modules
