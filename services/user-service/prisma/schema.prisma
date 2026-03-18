@@ -1,0 +1,11 @@
+// Initial Prisma schema for user-service
+// No business tables yet
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "@ims/shared-tsconfig",
+  "version": "0.1.0",
+  "files": ["tsconfig.json"],
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

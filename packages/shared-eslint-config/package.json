@@ -1,0 +1,10 @@
+{
+  "name": "@ims/shared-eslint-config",
+  "version": "0.1.0",
+  "main": "index.js",
+  "files": ["index.js"],
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "eslint-config-prettier": "^9.0.0"
+  }
+}

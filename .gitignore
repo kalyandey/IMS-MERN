@@ -1,0 +1,30 @@
+# Node
+node_modules/
+
+# Logs
+logs/
+*.log
+
+# Dependency directories
+apps/*/node_modules/
+services/*/node_modules/
+packages/*/node_modules/
+
+# Build outputs
+dist/
+build/
+
+# TypeScript
+*.tsbuildinfo
+
+# Env
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Misc
+.DS_Store
+Thumbs.db
